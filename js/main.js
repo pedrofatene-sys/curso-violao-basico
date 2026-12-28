@@ -15,7 +15,21 @@ const channels = [
     { id: 'cAxs0WA7uhA', name: 'Flores' },
     { id: 'EDT-5ykwHm4', name: 'Parabéns Pra Você' },
     { id: '855K3-RBeAc', name: 'Pestana' },
-    { id: 'epUtlcS7mYs', name: 'Tocando em Frente' }    
+    { id: 'epUtlcS7mYs', name: 'Tocando em Frente' },
+    { id: 'rYx37M_Swgk', name: 'Tipos de Violão e Postura - Violão BÁSICO' },
+    { id: 'Tn0YmZZ651k', name: 'Notas Musicais e Oitavas - Violão BÁSICO' },
+    { id: 'qS-XCMxlD7E', name: 'Afinando o Violão - Violão BÁSICO' },
+    { id: 'Rv9ruFqOPAU', name: 'Ritmo, Compasso e Tablatura / Exercícios 1, 2 e 3 - Violão BÁSICO' },
+    { id: 'I4dwRVExSfU', name: 'Destravando os Dedos - Violão BÁSICO' },
+    { id: 'wtIXj-2OqBw', name: 'Primeiros Acordes: Em e D - Violão BÁSICO' },
+    { id: 'iYUEEkonrnw', name: 'Pra Não Dizer Que Não Falei das Flores - Violão BÁSICO' },
+    { id: 'ZC7UlhDR9hw', name: 'Garota Nacional - Violão BÁSICO' },
+    { id: 'HxyZIRJVnX8', name: 'Mi Maior e Lá Maior - Violão BÁSICO' },
+    { id: 'l4zLJg3R8A4', name: 'A Casa - Violão BÁSICO' },
+    { id: '5dnrr1nGWfQ', name: 'E7 e A7 / Asa Branca - Violão BÁSICO' },
+    { id: 'Ze11ALI1d64', name: 'Destravando os Dedos II - Exercícios 6 e 7 - Violão BÁSICO' },
+    { id: 'k6uEyz3CxzY', name: 'Sol Maior / Flores - Violão BÁSICO' },
+    { id: 'p7CtioI1Z5s', name: 'Parabéns Pra Você - Violão BÁSICO' }    
 ];
 
 // Estado atual
